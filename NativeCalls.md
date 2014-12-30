@@ -1,6 +1,6 @@
 Shen runs under a variety of platforms including
 
- * [Common Lisp](#common_lisp)
+ * [Common Lisp](#common-lisp)
  * [Clojure](#clojure)
  * [Javascript](#havascript)
  * [Java](#java)
