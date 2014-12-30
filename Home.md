@@ -18,6 +18,10 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
  * [[Concurrency]]
  * [[Native Calls|NativeCalls]]
 
+### Libraries
+
+ * [Shen experimental libraries](https://github.com/vasil-sd/shen-libs)
+
 ### For Port developers
 
  * [[Port Developer Notes|PortDeveloperNotes]]
