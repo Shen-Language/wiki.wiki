@@ -18,9 +18,11 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
  * [[Concurrency]]
  * [[Native Calls|NativeCalls]]
 
-### Libraries
+### Libraries/Tools
 
  * [Shen experimental libraries](https://github.com/vasil-sd/shen-libs)
+ * [Shen KLambda to KLVM translator](https://github.com/gravicappa/klvm)
+ * [Command line REPL for running Shen](https://github.com/gravicappa/shen_run)
 
 ### For Port developers
 
