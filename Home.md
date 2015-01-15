@@ -34,11 +34,13 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
 
  * [[CLisp|Ports/CLisp]]
  * [[SBCL|Ports/SBCL]]
- * [[Javascript|Ports/Javascript]]
- * [[Clojure|Ports/Clojure]]
- * [[Scheme|Ports/Scheme]]
- * [[Java|Ports/Java]]
- * [[Ruby|Ports/Ruby]]
+ * [[Javascript|Ports/Javascript]]: [shen-js](https://github.com/gravicappa/shen-js)
+ * [[Clojure|Ports/Clojure]]: [shen.clj](https://github.com/michaelsbradleyjr/shen.clj)
+ * [[Scheme|Ports/Scheme]]: [chibi-shen](http://github.com/tizoc/chibi-shen)
+ * [[Java|Ports/Java]]: [shen.java](https://github.com/hraberg/Shen.java)
+ * [[Ruby|Ports/Ruby]]: [shen-ruby](https://github.com/gregspurrier/shen-ruby)
+ * [[Python|Ports/Python]]: [shen-py](https://github.com/gravicappa/shen-py), [pyshen](https://github.com/yminer/pyshen)
+ * [[Haskell|Ports/Haskell]]: [shentong](https://github.com/mthom/shentong)
 
 ### Book
 
