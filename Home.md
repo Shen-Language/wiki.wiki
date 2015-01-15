@@ -48,6 +48,12 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
  * [[Python|Ports/Python]]: [shen-py](https://github.com/gravicappa/shen-py), [pyshen](https://github.com/yminer/pyshen)
  * [[Haskell|Ports/Haskell]]: [shentong](https://github.com/mthom/shentong)
 
+### Community
+
+  * [News Group](https://groups.google.com/forum/?hl=en#!forum/qilang)
+  * [Twitter](https://twitter.com/shenlanguage)
+  * IRC: #shen channel @ [freenode](http://freenode.net) (irc.freenode.net)
+
 ### Book
 
 The official guide to Shen, _The Book of Shen_, can be bought [here](http://www.fast-print.net/bookshop/1506/the-book-of-shen-second-edition).
