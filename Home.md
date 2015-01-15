@@ -54,6 +54,11 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
   * [Twitter](https://twitter.com/shenlanguage)
   * IRC: #shen channel @ [freenode](http://freenode.net) (irc.freenode.net)
 
+### Blogs with Shen articles
+
+  * [imagine27](http://jng.imagine27.com/index.php/category/functional-programming/shen-qi)
+  * [klltkr](http://www.klltkr.com)
+
 ### Book
 
 The official guide to Shen, _The Book of Shen_, can be bought [here](http://www.fast-print.net/bookshop/1506/the-book-of-shen-second-edition).
