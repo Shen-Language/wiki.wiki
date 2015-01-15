@@ -4,9 +4,11 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
 
 ## About Shen
 
-### Introduction
+### Resources
 
  * ["Learn Shen" page on Shen's website](http://www.shenlanguage.org/learn-shen/index.html)
+ * [The Official Shen Standard](http://www.shenlanguage.org/Documentation/shendoc.htm)
+ * [System Functions and their Types in Shen (pdf)](http://www.shenlanguage.org/learn-shen/system.pdf)
  * [Download page](http://www.shenlanguage.org/download_form.html)
 
 ### Topics
