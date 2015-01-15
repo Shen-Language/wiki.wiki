@@ -58,6 +58,7 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
 
   * [imagine27](http://jng.imagine27.com/index.php/category/functional-programming/shen-qi)
   * [klltkr](http://www.klltkr.com)
+  * [Some Qi articles on the old lambdassociates website](http://www.shenlanguage.org/lambdassociates/htdocs/studies/index.htm)
 
 ### Book
 
