@@ -24,6 +24,10 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
  * [Shen KLambda to KLVM translator](https://github.com/gravicappa/klvm)
  * [Command line REPL for running Shen](https://github.com/gravicappa/shen_run)
 
+### Editors
+
+ * [shen-mode for emacs](https://github.com/eschulte/shen-mode)
+
 ### For Port developers
 
  * [[Port Developer Notes|PortDeveloperNotes]]
