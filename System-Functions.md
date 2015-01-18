@@ -524,7 +524,7 @@ or **out**) and creates either a source or a sink stream.
 
 ## or
 
-**Type:** **`boolean --> (boolean --> boolean)`**
+**Type:** **`boolean --> boolean --> boolean`**
 
 Boolean or.
 
