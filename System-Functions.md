@@ -1,3 +1,5 @@
+# System Functions and their Types in Shen
+
 ## absvector
 
 **Type:** *none*
@@ -267,7 +269,7 @@ For the argument run or real returns a number representing the real or run time 
 
 **Type:** *none*
 
-takes a symbol S, a pointer P and optionally a vector V and returns the value in V pointed by P from S (if one exists) or an error otherwise. If V is omitted the global property vector is used.
+Takes a symbol *S*, a pointer *P* and optionally a vector *V* and returns the value in *V* pointed by *P* from *S* (if one exists) or an error otherwise. If *V* is omitted the global property vector is used.
 
 
 ## hash
@@ -281,14 +283,14 @@ Returns a hashing of the first argument subject to the restriction that the enco
 
 **Type:** **`(list A) --> A`**
 
-Returns the first element of a list; if the list is empty returns an error
+Returns the first element of a list; if the list is empty returns an error.
 
 
 ## hd
 
 **Type:** **`(list A) --> A`**
 
-Returns the first element of a list; if the list is empty returns an unspecified object
+Returns the first element of a list; if the list is empty returns an unspecified object.
 
 
 ## hdstr
@@ -358,7 +360,7 @@ Special form. Takes inputs of the form : **<expr>**. Where *d*(**<expr>**) is th
 
 **Type:** **`A --> boolean`**
 
-recognises integers.
+Recognises integers.
 
 
 ## intern
@@ -448,8 +450,7 @@ The first input is applied to each member of the second input and the results co
 
 **Type:** **`(A --> (list B)) --> (list A) --> (list B)`**
 
-The first input is applied to each member of the second input and the results appended into
-one list.
+The first input is applied to each member of the second input and the results appended into one list.
 
 
 ## make-string
@@ -491,7 +492,7 @@ Gets the nth element of a list numbered from 1.
 
 **Type:** **`A --> boolean`**
 
-recognises numbers.
+Recognises numbers.
 
 
 ## n->string
@@ -766,7 +767,7 @@ error may be returned.
 
 **Type:** **`A --> boolean`**
 
-recognises strings.
+Recognises strings.
 
 
 ## string->n
@@ -794,7 +795,7 @@ Sums a list of numbers.
 
 **Type:** **`A --> boolean`**
 
-recognises symbols.
+Recognises symbols.
 
 
 ## systemf
@@ -878,7 +879,7 @@ Tracks the I/O behaviour of a function.
 
 **Type:** **`A --> boolean`**
 
-recognises tuples.
+Recognises tuples.
 
 
 ## type 
