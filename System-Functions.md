@@ -64,7 +64,7 @@ Given a Shen function, returns its arity otherwise -1.
 
 **Type:** **`A --> boolean`**
 
-recognises booleans.
+Recognises booleans.
 
 
 ## bound?
@@ -120,7 +120,7 @@ Returns **true** iff the input is a non-empty list.
 
 **Type:** *none*
 
-Takes a function name f and a type t expressed as a list and gives f the type t.
+Takes a function name *f* and a type *t* expressed as a list and gives *f* the type *t*.
 
 
 ## define
@@ -351,7 +351,7 @@ The input is ignored. Returns the number of logical inferences executed since th
 
 **Type:** *none*
 
-Special form. Takes inputs of the form : **<expr>**. Where *d*(**<expr>**) is the type denoted by the choice of expression (e.g. ‘number’ denotes the type number). Takes a user input *i* and returns the normal form of *i* given *i* is of the type *d*(**<expr>**).
+Special form. Takes inputs of the form : **&lt;expr&gt;**. Where *d*(**&lt;expr&gt;**) is the type denoted by the choice of expression (e.g. ‘number’ denotes the type number). Takes a user input *i* and returns the normal form of *i* given *i* is of the type *d*(**&lt;expr&gt;**).
 
 
 ## integer?
