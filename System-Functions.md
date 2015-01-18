@@ -1,5 +1,3 @@
-# System Functions and their Types in Shen
-
 ## absvector
 
 **Type:** *none*
