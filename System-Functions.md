@@ -1090,7 +1090,7 @@ Equal to.
 Greater than or equal to.
 
 
-## <=
+## <= <a name=less-or-equal></a>
 
 **Type:** **`number --> number --> boolean`**
 
