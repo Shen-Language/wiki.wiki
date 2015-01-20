@@ -1,3 +1,10 @@
+## abort
+
+**Type:** *none*
+
+**TODO**
+
+
 ## absvector
 
 **Type:** *none*
@@ -17,6 +24,7 @@ Recognises native vectors.
 
 **Required:** works for any vector created by **absvector**.
 
+
 ## address->
 
 **Type:** *none*
@@ -24,6 +32,7 @@ Recognises native vectors.
 Given a native vector *A*, a positive integer *i* and a value *V* places *V* in the *A[i]*th position.
 
 **Required:** works for any vector created by **absvector**.
+
 
 ## <-address
 
@@ -60,6 +69,11 @@ Appends two lists into one list.
 Given a Shen function, returns its arity otherwise -1.
 
 
+## assoc
+
+**TODO**
+
+
 ## boolean?
 
 **Type:** **`A --> boolean`**
@@ -93,6 +107,11 @@ Closes a stream returning the empty list.
 **Type:** **`string --> string --> string`**
 
 Concatenates two strings.
+
+
+## compile
+
+**TODO**
 
 
 ## concat
@@ -219,6 +238,16 @@ Explodes an object to a list of strings.
 **Type:** **`symbol --> (list symbol)`**
 
 Given a package name, returns the list of symbols external to that package.
+
+
+## fail
+
+**TODO**
+
+
+## fail-if
+
+**TODO**
 
 
 ## fix
@@ -388,6 +417,11 @@ Computes the intersection of two lists.
 Returns the last input to standard input embedded in a string.
 
 
+## kill
+
+**TODO**
+
+
 ## lambda
 
 **Type:** *none*
@@ -522,6 +556,11 @@ Takes two arguments; the location from which it is drawn and the direction (**in
 or **out**) and creates either a source or a sink stream.
 
 
+## optimise
+
+**TODO**
+
+
 ## or
 
 **Type:** **`boolean --> boolean --> boolean`**
@@ -550,11 +589,14 @@ A special form: takes a string followed by n (n >= 0) well-typed expressions; pr
 Takes a symbol, a list of symbols and any number of expressions and places them in a package.
 
 
-## package-exists?
+## port
 
-**Type:** **`symbol --> boolean`**
+**TODO**
 
-Returns **true** if the symbol names a package else returns **false**.
+
+## porters
+
+**TODO**
 
 
 ## pos
@@ -662,6 +704,11 @@ Returns the string contents of an ASCII file designated by a string.
 Reads a list of expressions from a string.
 
 
+## release
+
+**TODO**
+
+
 ## remove
 
 **Type:** **`A --> (list A) --> (list A)`**
@@ -765,7 +812,12 @@ Recognises strings.
 
 **Type:** **`string --> number`**
 
-Maps a unti string to its code point.
+Maps a unit string to its code point.
+
+
+## string->symbol
+
+**TODO**
 
 
 ## subst
