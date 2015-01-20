@@ -964,13 +964,6 @@ Given a vector *V* and an index *i* and object *o*, assigns *o* to *V[i]*.
 Given a vector *V* and an index *i*, retrueves the value stored in *V[i]*.
 
 
-## vector?
-
-**Type:** **`A --> boolean`**
-
-Recognises standard vectors.
-
-
 ## write-byte
 
 **Type:** **`number --> (stream out) --> number`**
