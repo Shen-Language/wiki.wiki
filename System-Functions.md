@@ -568,7 +568,7 @@ or **out**) and creates either a source or a sink stream.
 
 **Type:** **`symbol --> boolean`**
 
-Receives either **+** or **–** and respectively enables/disables type annotations in the generated KLambda code.
+Receives either **+** or **–** and respectively enables/disables type annotations in the generated KLambda code. The default is **-**.
 
 
 ## or
