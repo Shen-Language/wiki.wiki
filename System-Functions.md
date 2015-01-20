@@ -2,7 +2,7 @@
 
 **Type:** *none*
 
-**TODO**
+Raises an error with an empty message.
 
 
 ## absvector
@@ -71,7 +71,9 @@ Given a Shen function, returns its arity otherwise -1.
 
 ## assoc
 
-**TODO**
+**Type:** **`A --> (list (list A)) --> (list A)`**
+
+Given an object *x* and an **association list** *l*, returns the first list inside *l* with a head equal to *x*, or the empty list if no match is found.
 
 
 ## boolean?
@@ -111,7 +113,9 @@ Concatenates two strings.
 
 ## compile
 
-**TODO**
+**Type:** **`(A ==> B) --> A --> (A --> B) --> B`**
+
+Given a **Shen-YACC** non-terminal *y*, an input *x* and an (optional) error continuation *e*, invokes *y* with *x* as the input. In the case of a failure, the continuation *e* is called with the result.
 
 
 ## concat
@@ -125,7 +129,7 @@ Concatenates two symbols or booleans.
 
 **Type:** *none*
 
-A special form that takes an object e of type A and a list l of type (list A) and produces a list of type (list A) by adding e to the front of l.
+A special form that takes an object *e* of type *A* and a list *l* of type *(list A)* and produces a list of type *(list A)* by adding *e* to the front of *l*.
 
 
 ## cons?
@@ -242,12 +246,16 @@ Given a package name, returns the list of symbols external to that package.
 
 ## fail
 
-**TODO**
+**Type:** *none*
+
+Constructor for the **failure object**.
 
 
 ## fail-if
 
-**TODO**
+**Type:**: **`(symbol --> boolean) --> symbol --> symbol)`**
+
+Given a function *f* and an object *x*. If the result of `(f x)` is **true** then the **failure object** is returned, otherwise *x* is returned.
 
 
 ## fix
@@ -558,7 +566,9 @@ or **out**) and creates either a source or a sink stream.
 
 ## optimise
 
-**TODO**
+**Type:** **`symbol --> boolean`**
+
+Receives either **+** or **–** and respectively enables/disables type annotations in the generated KLambda code.
 
 
 ## or
@@ -577,7 +587,7 @@ Returns a string denoting the operating system on which Shen is running.
 
 ## output
 
-**Type:** **`_ `**
+**Type:** *none*
 
 A special form: takes a string followed by n (n >= 0) well-typed expressions; prints a message to the screen and returns an object of type string (the string "done").
 
@@ -591,12 +601,16 @@ Takes a symbol, a list of symbols and any number of expressions and places them 
 
 ## port
 
-**TODO**
+**Type:** **`--> string`**
+
+Returns a string denoting the version of the port on which Shen is running.
 
 
 ## porters
 
-**TODO**
+**Type:** **`--> string`**
+
+Returns a string denoting the name(s) of the author(s) of the port on which Shen is running.
 
 
 ## pos
@@ -702,11 +716,6 @@ Returns the string contents of an ASCII file designated by a string.
 **Type:** **`string --> (list unit)`**
 
 Reads a list of expressions from a string.
-
-
-## release
-
-**TODO**
 
 
 ## remove
@@ -817,7 +826,9 @@ Maps a unit string to its code point.
 
 ## string->symbol
 
-**TODO**
+**Type:** **`string --> symbol`**
+
+Extracts a symbol from a string. Raises an error if the passed string cannot be mapped to a valid symbol.
 
 
 ## subst
