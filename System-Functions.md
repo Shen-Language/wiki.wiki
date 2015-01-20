@@ -497,7 +497,7 @@ The first input is applied to each member of the second input and the results ap
 
 **Type:** *none*
 
-A special form: takes a string followed by n (n  0) well-typed expressions; assembles and returns a string.
+A special form: takes a string followed by n (n >= 0) well-typed expressions; assembles and returns a string.
 
 
 ## maxinferences
@@ -1108,7 +1108,7 @@ Number division.
 
 **Type:** *none*
 
-Abstraction builder, receives n variables and an expression; does the job of a (nested)  in the lambda calculus.
+Abstraction builder, receives n variables and an expression; does the job of a (nested) *lambda* in the lambda calculus.
 
 
 ## >
