@@ -65,6 +65,8 @@ The Shen reader will read a symbol like foo:bar as foo : bar. Programmers wantin
 
 ## Scheme
 
+**NOTE**: as of chibi-shen 0.9 the method described does not work (and will change in release 0.10), see [this comment](https://github.com/tizoc/chibi-shen/issues/1#issuecomment-72329117) for an alternative.
+
 `($native exp ...)` will compile those expressions as-is. It can be used to reference bindings in the underlying scheme (for example `($native display)` will return a reference to the display function in Scheme) `($import scheme-name shen-name arity)` will import a binding from Scheme to Shen and store its arity. 
 
 Example:
