@@ -79,6 +79,8 @@ Example:
 
 ## Ruby
 
+See the [Ruby<->Shen Interop](https://github.com/gregspurrier/shen-ruby#ruby-shen-interop) section in ShenRuby's README file for more information.
+
 ## Javascript
 
 ## Clojure
