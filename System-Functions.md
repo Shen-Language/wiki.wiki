@@ -599,6 +599,13 @@ A special form: takes a string followed by n (n >= 0) well-typed expressions; pr
 Takes a symbol, a list of symbols and any number of expressions and places them in a package.
 
 
+## package?
+
+**Type:** **`symbol --> boolean`**
+
+Returns **true** when the package exists and **false** otherwise.
+
+
 ## port
 
 **Type:** **`--> string`**
@@ -854,9 +861,9 @@ Recognises symbols.
 
 ## systemf
 
-**Type:** **`symbol --> (list symbol)`**
+**Type:** **`symbol --> symbol`**
 
-Gives the symbol the status of an identifier for a system function; its definition may not be overwritten. Returns the list of symbols with this status.
+Gives the symbol the status of an identifier for a system function; its definition may not be overwritten. Returns its argument.
 
 
 ## tail
@@ -963,6 +970,12 @@ Forms the union of two lists.
 
 Unprofiles a function.
 
+
+## unput
+
+**Type:** *none*
+
+2-place function that takes a symbol *S*, and a pointer *P* (a string symbol or number). The value at *P* (if any) is removed, making *P* point to nothing.
 
 ## unspecialise
 
