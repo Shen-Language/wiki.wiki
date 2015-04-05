@@ -65,17 +65,37 @@ The Shen reader will read a symbol like foo:bar as foo : bar. Programmers wantin
 
 ## Scheme
 
-**NOTE**: as of chibi-shen 0.9 the method described does not work (and will change in release 0.10), see [this comment](https://github.com/tizoc/chibi-shen/issues/1#issuecomment-72329117) for an alternative.
+Scheme functions live under the `scm` namespace (`scm.` prefix). For example: `(scm.write [1 2 3 4])` invokes Scheme's `write` function with a list as an argument.
 
-`($native exp ...)` will compile those expressions as-is. It can be used to reference bindings in the underlying scheme (for example `($native display)` will return a reference to the display function in Scheme) `($import scheme-name shen-name arity)` will import a binding from Scheme to Shen and store its arity. 
-
-Example:
+To send literal, unprocessed code to the underlying interpreter the `scm.` form can be used:
 
 ```
-($import string-join string-join 1) 
- (string-join ["abc" "def"]) 
- => "abcdef" 
+(0-) (scm. "(scm.+ 1 2 3 4)")
+10
+
+(1-) (scm. "(scm.define (func-name x) (scm.display x) (scm.newline))")
+#<undef>
+
+(2-) (func-name "test")
+test
+#<undef>
+
 ```
+
+To import Scheme functions use `scm.import-from-module`, example:
+
+```
+(6-) (scm.import-from-module [srfi 27] [[scm.random-integer random-integer] [scm.random-real random-real]])
+[[scm.random-integer random-integer] [scm.random-real random-real]]
+
+(7-) (scm.random-integer 1000)
+927
+
+(8-) (scm.random-real)
+0.155211571676289
+```
+
+See the [Native Calls section in chibi-shen's Readme](https://github.com/tizoc/chibi-shen#native-calls) for more information.
 
 ## Java
 
