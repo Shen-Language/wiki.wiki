@@ -55,6 +55,7 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
  * [[Ruby|Ports/Ruby]]: [ShenRuby](https://github.com/gregspurrier/shen-ruby)
  * [[Python|Ports/Python]]: [shen-py](https://github.com/gravicappa/shen-py), [pyshen](https://github.com/yminer/pyshen)
  * [[Haskell|Ports/Haskell]]: [shentong](https://github.com/mthom/shentong)
+ * [[.Net/Mono|Ports/CLR]]: [ShenSharp](https://github.com/rkoeninger/ShenSharp)
 
 ### Community
 
