@@ -13,17 +13,7 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
 
 ### Topics
 
- * [[Basic Syntax|BasicSyntax]]
- * [[Currying]]
- * [[Data Types|DataTypes]]
- * [[Pattern Matching|PatternMatching]]
- * [[Macros]]
- * [[Lazy Evaluation|LazyEvaluation]]
- * [[Type System|TypeSystem]]
- * [[Prolog]]
- * [[Compiler-Compiler|CompilerCompiler]]
  * [[System Functions|System-Functions]]
- * [[Concurrency]]
  * [[Native Calls|NativeCalls]]
 
 ### Libraries/Tools
@@ -41,8 +31,6 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
  * [[Port Developer Notes|PortDeveloperNotes]]
  * [[KLambda]]
  * [[Compiling Shen Code to KLambda|Compiling-Shen-code-to-KLambda]]
- * [[Optimizations]]
- * [[Trampolines]]
 
 ### Ports
 
