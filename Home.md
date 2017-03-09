@@ -38,7 +38,7 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
  * [[SBCL|Ports/SBCL]]
  * [[Javascript|Ports/Javascript]]: [shen-js](https://github.com/gravicappa/shen-js)
  * [[Clojure|Ports/Clojure]]: [shen.clj](https://github.com/michaelsbradleyjr/shen.clj)
- * [[Scheme|Ports/Scheme]]: [chibi-shen](http://github.com/tizoc/chibi-shen)
+ * [[Scheme|Ports/Scheme]]: [shen-scheme](http://github.com/tizoc/shen-scheme)
  * [[Java|Ports/Java]]: [shen.java](https://github.com/hraberg/Shen.java)
  * [[Ruby|Ports/Ruby]]: [ShenRuby](https://github.com/gregspurrier/shen-ruby)
  * [[Python|Ports/Python]]: [shen-py](https://github.com/gravicappa/shen-py), [pyshen](https://github.com/yminer/pyshen)
