@@ -1,1 +1,0 @@
-A concurrency model exists for SBCL (to be posted soon).
