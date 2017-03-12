@@ -1,6 +1,6 @@
 # Kλ
 
-This document describes all of the requires a port must adhere to in implementing Kλ. It does not describe implementation details or performance hints a port might want to consider.
+This document describes all of the requirements a port must adhere to in implementing Kλ. It does not describe implementation details or performance hints a port might want to consider.
 
   * [Syntax](#syntax)
   * [Namespace Model](#namespace-model)
