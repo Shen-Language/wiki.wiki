@@ -221,11 +221,11 @@ Creates a new `cons` out of the two given values. Lists are formed using chains 
 
 **Function** **`hd`** : `cons --> any`
 
-Returns the first value in a cons.
+Returns the first value in a cons. Raises an error if argument is not a cons.
 
 **Function** **`tl`** : `cons --> any`
 
-Returns the second value in a cons.
+Returns the second value in a cons. Raises an error if argument is not a cons.
 
 ### Streams
 
