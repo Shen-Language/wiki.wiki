@@ -52,13 +52,13 @@ Instance and static method calls are done with `(clr.invoke Object MethodName Ar
 
 `NullReferenceException`s will be raised if a property or method is accessed on a null reference as usual. The Shen error message will be the typical "Object reference not set to an instance of an object".
 
-Class names can be given aliases using `(clr.alias Alias FullName)`. `FullName` must include the full namespace.
+Class names can be given aliases using `(clr.alias Alias FullName)`. `FullName` must include the full namespace. Default aliases are provided that match the typical aliases in C#: `bool`, `int`, `string`, etc.
 
 ```
 (0-) (clr.alias List System.Collections.Generic.List)
 []
 
-(1-) (let L (clr.new List<System.String> [])
+(1-) (let L (clr.new List<string> [])
           _ (clr.invoke L Add [(clr.string "hi")])
           X (clr.get-index L (clr.int 0))
           (clr.unbox X))
