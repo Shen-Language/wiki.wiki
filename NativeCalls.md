@@ -46,13 +46,24 @@ Primitives can be created using Shen values using the following functions:
 
 `(clr.new ClassName Args)` creates a new instance of `ClassName`. Use an empty list (`[]`) for a no-arg or default constructor.
 
-Instance and static properties can be accessed using `(clr.get Object PropertyName)`, `(clr.set Object PropertyName Value)`, `(clr.get-static ClassName PropertyName)` and `(clr.set-static ClassName PropertyName Value)`. If a class has an indexer property (i.e. `obj[index]`), it can be accessed using `(clr.get-index Object Index)` and `(clr.set-index Object Index Value)`.
+Instance and static properties can be accessed using `(clr.get Object PropertyName)`, `(clr.set Object PropertyName Value)`, `(clr.get-static ClassName PropertyName)` and `(clr.set-static ClassName PropertyName Value)`. If a class has an indexer property (i.e. `obj[index]`), it can be accessed using `(clr.get-index Object Indicies)` and `(clr.set-index Object Indicies Value)`.
 
 Instance and static method calls are done with `(clr.invoke Object MethodName Args)` and `(clr.invoke-static ClassName MethodName Args)`.
 
 `NullReferenceException`s will be raised if a property or method is accessed on a null reference as usual. The Shen error message will be the typical "Object reference not set to an instance of an object".
 
-Class names can be given aliases using `(clr.alias Alias FullName)`. `FullName` must include the full namespace with specified type parameters.
+Class names can be given aliases using `(clr.alias Alias FullName)`. `FullName` must include the full namespace.
+
+```
+(0-) (clr.alias List System.Collections.Generic.List)
+[]
+
+(1-) (let L (clr.new List<System.String> [])
+          _ (clr.invoke L Add [(clr.string "hi")])
+          X (clr.get-index L (clr.int 0))
+          (clr.unbox X))
+"hi"
+```
 
 ## Common Lisp
 
