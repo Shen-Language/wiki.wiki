@@ -1,9 +1,10 @@
 Shen runs under a variety of platforms including
 
- * [Common Lisp](#common-lisp)
  * [Clojure](#clojure)
- * [Javascript](#javascript)
+ * [Common Language Runtime](#common-language-runtime)
+ * [Common Lisp](#common-lisp)
  * [Java](#java)
+ * [Javascript](#javascript)
  * [Scheme](#scheme)
  * [Ruby](#ruby)
 
@@ -75,3 +76,30 @@ Shen FFI can be used for (basic) interaction with Clojure from Shen:
 (call-ffi clj (System/currentTimeMillis))
 1336093159995
 ```
+
+## Common Language Runtime
+
+CLR `System.Object` references are one of the fundamental data types in [ShenSharp](https://github.com/rkoeninger/ShenSharp). Object references can be boxed primitives (e.g. `int`, `decimal`, `bool`, etc.) or `null`. Pointers and unsafe code are not supported.
+
+Primitives can be created using Shen values using the following functions:
+
+|     CLR Type     |     Function      |
+|:-----------------|:------------------|
+| `null`           | `(clr.null)`      |
+| `System.Boolean` | `(clr.bool X)`    |
+| `System.Int32`   | `(clr.int X)`     |
+| `System.Float64` | `(clr.double X)`  |
+| `System.Decimal` | `(clr.decimal X)` |
+| `System.String`  | `(clr.string X)`  |
+
+`(clr.unbox)` creates a Shen value from the related CLR value for `null`, `bool`, `int`, `double`, `decimal` and `string`.
+
+`(clr.new ClassName Args)` creates a new instance of `ClassName`. Use an empty list (`[]`) for a no-arg or default constructor.
+
+Instance and static properties can be accessed using `(clr.get Object PropertyName)`, `(clr.set Object PropertyName Value)`, `(clr.get-static ClassName PropertyName)` and `(clr.set-static ClassName PropertyName Value)`. If a class has an indexer property (i.e. `obj[index]`), it can be accessed using `(clr.get-index Object Index)` and `(clr.set-index Object Index Value)`.
+
+Instance and static method calls are done with `(clr.invoke Object MethodName Args)` and `(clr.invoke-static ClassName MethodName Args)`.
+
+`NullReferenceException`s will be raised if a property or method is accessed on a null reference as usual. The Shen error message will be the typical "Object reference not set to an instance of an object".
+
+Class names can be given aliases using `(clr.alias Alias FullName)`. `FullName` must include the full namespace with specified type parameters.
