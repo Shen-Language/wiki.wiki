@@ -38,7 +38,7 @@ Primitives can be created using Shen values using the following functions:
 | `null`           | `(clr.null)`      |
 | `System.Boolean` | `(clr.bool X)`    |
 | `System.Int32`   | `(clr.int X)`     |
-| `System.Float64` | `(clr.double X)`  |
+| `System.Double`  | `(clr.double X)`  |
 | `System.Decimal` | `(clr.decimal X)` |
 | `System.String`  | `(clr.string X)`  |
 
