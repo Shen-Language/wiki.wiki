@@ -8,7 +8,7 @@ To compile Shen code to KLambda code the following function can be used:
 **Note:**
 
 * As of Shen 16 this works, but may not be the case in other versions.
-* `shen.elim-def` is side-effecful if `Code` is a `define` expression, and the result of `(ps <Name>)` (where `<Name>`) is the name of the function will be overwritten with the resulting code (but the definition of the function itself will not).
+* `shen.elim-def` is side-effectful if `Code` is a `define` expression, and the result of `(ps <Name>)` (where `<Name>`) is the name of the function will be overwritten with the resulting code (but the definition of the function itself will not).
 
 Example:
 
