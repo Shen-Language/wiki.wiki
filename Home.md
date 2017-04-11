@@ -34,16 +34,16 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
 
 ### Ports
 
- * [[CLisp|Ports/CLisp]]
- * [[SBCL|Ports/SBCL]]
- * [[Javascript|Ports/Javascript]]: [shen-js](https://github.com/gravicappa/shen-js)
- * [[Clojure|Ports/Clojure]]: [shen.clj](https://github.com/michaelsbradleyjr/shen.clj)
- * [[Scheme|Ports/Scheme]]: [shen-scheme](http://github.com/tizoc/shen-scheme)
- * [[Java|Ports/Java]]: [shen.java](https://github.com/hraberg/Shen.java)
- * [[Ruby|Ports/Ruby]]: [ShenRuby](https://github.com/gregspurrier/shen-ruby)
- * [[Python|Ports/Python]]: [shen-py](https://github.com/gravicappa/shen-py), [pyshen](https://github.com/yminer/pyshen)
- * [[Haskell|Ports/Haskell]]: [shentong](https://github.com/mthom/shentong)
- * [[.Net/Mono|Ports/CLR]]: [ShenSharp](https://github.com/rkoeninger/ShenSharp)
+ * CLisp: [shen-clisp](https://github.com/Shen-Language/shen-clisp)
+ * Clojure: [shen.clj](https://github.com/michaelsbradleyjr/shen.clj)
+ * CLR: [ShenSharp](https://github.com/rkoeninger/ShenSharp)
+ * Haskell: [shentong](https://github.com/mthom/shentong)
+ * Java: [shen.java](https://github.com/hraberg/Shen.java)
+ * Javascript: [shen-js](https://github.com/gravicappa/shen-js)
+ * Python: [shen-py](https://github.com/gravicappa/shen-py), [pyshen](https://github.com/yminer/pyshen)
+ * Ruby: [ShenRuby](https://github.com/gregspurrier/shen-ruby)
+ * SBCL: [shen-sbcl](https://github.com/Shen-Language/shen-sbcl), [Shen-SBCL (enhanced fork)](https://github.com/NHALX/Shen-SBCL)
+ * Scheme: [shen-scheme](http://github.com/tizoc/shen-scheme)
 
 ### Community
 
