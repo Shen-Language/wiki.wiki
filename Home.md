@@ -6,6 +6,8 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
 
 ### Resources
 
+ * [Shen GitHub Organization](https://github.com/Shen-Language)
+ * [Shen Sources](https://github.com/Shen-Language/shen-sources)
  * ["The Shen OS Kernel Manual" page on Shen's website](http://www.shenlanguage.org/learn-shen/index.html)
  * [The Official Shen Standard](http://www.shenlanguage.org/learn-shen/shendoc.htm)
  * [Download page](http://www.shenlanguage.org/download_form.html)
@@ -39,10 +41,10 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
  * Clojure: [shen.clj](https://github.com/michaelsbradleyjr/shen.clj)
  * CLR: [ShenSharp](https://github.com/rkoeninger/ShenSharp)
  * Haskell: [shentong](https://github.com/mthom/shentong)
- * Java: [shen.java](https://github.com/hraberg/Shen.java)
+ * Java: [Shen.java](https://github.com/hraberg/Shen.java)
  * Javascript: [shen-js](https://github.com/gravicappa/shen-js)
  * Python: [shen-py](https://github.com/gravicappa/shen-py), [pyshen](https://github.com/yminer/pyshen)
- * Ruby: [ShenRuby](https://github.com/gregspurrier/shen-ruby)
+ * Ruby: [shen-ruby](https://github.com/gregspurrier/shen-ruby)
  * SBCL: [shen-sbcl](https://github.com/Shen-Language/shen-sbcl), [Shen-SBCL (enhanced fork)](https://github.com/NHALX/Shen-SBCL)
  * Scheme: [shen-scheme](http://github.com/tizoc/shen-scheme)
 
