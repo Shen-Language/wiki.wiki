@@ -40,6 +40,7 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
  * CLisp: [shen-clisp](https://github.com/Shen-Language/shen-clisp)
  * Clojure: [shen.clj](https://github.com/michaelsbradleyjr/shen.clj)
  * CLR: [ShenSharp](https://github.com/rkoeninger/ShenSharp)
+ * Emacs Lisp: [shen-elisp](https://github.com/deech/shen-elisp)
  * Haskell: [shentong](https://github.com/mthom/shentong)
  * Java: [Shen.java](https://github.com/hraberg/Shen.java)
  * Javascript: [shen-js](https://github.com/gravicappa/shen-js)
