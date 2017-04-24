@@ -49,6 +49,7 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
  * Ruby: [shen-ruby](https://github.com/gregspurrier/shen-ruby)
  * SBCL: [shen-sbcl](https://github.com/Shen-Language/shen-sbcl), [Shen-SBCL (enhanced fork)](https://github.com/NHALX/Shen-SBCL)
  * Scheme: [shen-scheme](http://github.com/tizoc/shen-scheme)
+ * Wasp-Lisp: [shen-wasp](https://github.com/doublec/shen-wasp)
 
 ### Community
 
