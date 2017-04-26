@@ -23,6 +23,10 @@ KLambda files should be loaded in the following order:
 
 The entry point to the Shen REPL is the `shen.shen` function in Shen 9.0 and later, and `shen-shen` in Shen versions up to 8.0.
 
+## Handling multibyte encoded I/O
+
+**TODO**
+
 # Port implementation performance recommendations
 
 ## Dynamic function applications
