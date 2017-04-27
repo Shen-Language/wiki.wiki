@@ -29,6 +29,12 @@ The entry point to the Shen REPL is the `shen.shen` function in Shen 9.0 and lat
 
 # Port implementation performance recommendations
 
+## Amount of time system functions are called
+
+For a rough estimate of what one can override to get better performance, here is a list of system functions ordered by the amount of times they are called when running the test suite in Shen 20:
+
+https://gist.github.com/otabat/0ffb06fb7517fcd11906086fcc511bee
+
 ## Dynamic function applications
 
 **TODO:** explain what kind of dynamic functions applications have to be supported by ports, and which ones are unnecessary.
