@@ -38,7 +38,7 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
 ### Ports
 
  * C: [shen-c](https://github.com/otabat/shen-c)
- * CLisp: [shen-clisp](https://github.com/Shen-Language/shen-clisp)
+ * Common Lisp: [shen-cl](https://github.com/Shen-Language/shen-cl) (CLisp, SBCL and Clozure), [Shen-SBCL (enhanced fork)](https://github.com/NHALX/Shen-SBCL)
  * Clojure: [shen.clj](https://github.com/michaelsbradleyjr/shen.clj)
  * CLR: [ShenSharp](https://github.com/rkoeninger/ShenSharp)
  * Emacs Lisp: [shen-elisp](https://github.com/deech/shen-elisp)
@@ -47,7 +47,6 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
  * Javascript: [shen-js](https://github.com/gravicappa/shen-js)
  * Python: [shen-py](https://github.com/gravicappa/shen-py), [pyshen](https://github.com/yminer/pyshen)
  * Ruby: [shen-ruby](https://github.com/gregspurrier/shen-ruby)
- * SBCL: [shen-sbcl](https://github.com/Shen-Language/shen-sbcl), [Shen-SBCL (enhanced fork)](https://github.com/NHALX/Shen-SBCL)
  * Scheme: [shen-scheme](http://github.com/tizoc/shen-scheme)
  * Wasp-Lisp: [shen-wasp](https://github.com/doublec/shen-wasp)
 
