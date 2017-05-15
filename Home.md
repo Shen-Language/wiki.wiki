@@ -28,6 +28,7 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
 ### Editors
 
  * [shen-mode for emacs](https://github.com/eschulte/shen-mode)
+ * [Plugin for Sublime Text 3](https://github.com/rkoeninger/sublime-shen)
 
 ### For Port developers
 
