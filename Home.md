@@ -65,4 +65,4 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
 
 ### Book
 
-The official guide to Shen, _The Book of Shen_, can be bought [here](http://www.fast-print.net/bookshop/1506/the-book-of-shen-second-edition).
+The official guide to Shen, _The Book of Shen_, can be bought [here](https://www.amazon.com/Book-Shen-Third-Mark-Tarver/dp/1784562130/ref=sr_1_5?ie=UTF8&qid=1494882009&sr=8-5&keywords=book+of+shen).
