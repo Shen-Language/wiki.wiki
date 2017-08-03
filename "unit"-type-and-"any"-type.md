@@ -6,7 +6,7 @@
 
 To define a type that can be inhabited by values of any other type, the following code can be used.
 
-```shen
+```
 (datatype any
   X : Type;
   ________________
