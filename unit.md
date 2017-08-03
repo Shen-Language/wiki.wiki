@@ -1,4 +1,4 @@
-# `unit` type
+# The `unit` type
 
 **TODO**
 
