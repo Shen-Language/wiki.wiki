@@ -12,7 +12,7 @@
 
 # An `any` type
 
-To define a type that can be inhabited by values of any other type, the following code can be used.
+To define a type that covers all values of any other type, the following definition can be used.
 
 ```
 (datatype any
