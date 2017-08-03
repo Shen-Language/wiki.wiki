@@ -1,6 +1,8 @@
 # The `unit` type
 
-**TODO**
+**TODO**:
+- explain what `unit` is and isn't, and that it has no special meaning to the type checker
+- add a few examples (like `read-from-string` and how the type of the resulting list values can be recovered)
 
 # Defining an `any` type
 
