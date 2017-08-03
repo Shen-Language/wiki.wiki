@@ -4,7 +4,7 @@
 - explain what `unit` is and isn't, and that it has no special meaning to the type checker
 - add a few examples (like `read-from-string` and how the type of the resulting list values can be recovered)
 
-# Defining an `any` type
+# An `any` type
 
 To define a type that can be inhabited by values of any other type, the following code can be used.
 
@@ -71,3 +71,30 @@ maximum inferences exceeded~%
 ```
 
 **TODO** complete
+
+# Negative types
+
+**TODO** explain
+
+```
+(datatype not
+   X : A; !; fail!;
+   _____________________
+   X : (mode (not A) -);   
+   
+   _____________________
+   X : (mode (not A) -);)
+```
+
+Examples:
+
+```
+(18+) f : (not number)
+f : (not number)
+
+(19+) f : (not string)
+f : (not string)
+
+(20+) [4 r] : (list (not string))
+[4 r] : (list (not string))  
+```
