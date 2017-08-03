@@ -1,4 +1,4 @@
-# TOC
+# Contents
 
 - [The `unit` type](#the-unit-type)
 - [An `any` type](#an-any-type)
