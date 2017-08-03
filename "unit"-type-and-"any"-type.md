@@ -1,0 +1,71 @@
+# `unit` type
+
+**TODO**
+
+# Defining an `any` type
+
+To define a type that can be inhabited by values of any other type, the following code can be used.
+
+```shen
+(datatype any
+  X : Type;
+  ________________
+  X : (mode any -);)
+```
+
+This means "if X can be proven to be of any type, then it it can also be assumed that it is of type `any`"
+
+```
+(2+) a : any
+a : any
+
+(3+) 1 : any
+1 : any
+
+(4+) (* 1 2)
+2 : number
+
+(5+) (* 1 a)
+type error
+
+
+(6+) (* 1 a) : any
+type error
+```
+
+## Other definitions of `any` that don't work
+
+### Incorrect definition #1
+
+```
+(datatype any
+  ________________
+  X : (mode any -);)
+```
+
+This one doesn't work because it introduces a hole by letting the typechecker prove that anything is `any`:
+
+```
+(2+) (* 7 a) : any
+~s is not a number: a
+```
+
+That message is a runtime error, it doesn't come from the type checker. The reason this happens is that this definition specifies that anything can be proven to be of type `any`, while the original intention is that "anything that has a type, can also be considered to be of type `any`".
+
+### Incorrect definition #2
+
+```
+(datatype any
+  X : Type;
+  ________________
+  X : any;)
+```
+
+This one will not work, because when trying to prove an expression that shouldn't typecheck the typechecker will enter into an infinite loop:
+
+```
+(2+) (* 1 a)
+maximum inferences exceeded~%
+```
+
+**TODO** complete
