@@ -1,3 +1,9 @@
+# TOC
+
+- [The `unit` type](#the-unit-type)
+- [An `any` type](#an-any-type)
+- [Negative types](#negative-types)
+
 # The `unit` type
 
 **TODO**:
