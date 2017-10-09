@@ -39,14 +39,19 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
 ### Ports
 
  * C: [shen-c](https://github.com/otabat/shen-c)
- * Common Lisp: [shen-cl](https://github.com/Shen-Language/shen-cl) (CLisp, SBCL and Clozure), [Shen-SBCL (enhanced fork)](https://github.com/NHALX/Shen-SBCL)
+ * Common Lisp:
+   * [shen-cl](https://github.com/Shen-Language/shen-cl) (CLisp, Clozure, ECL and SBCL
+   * [Shen-SBCL](https://github.com/NHALX/Shen-SBCL)
  * Clojure: [shen.clj](https://github.com/michaelsbradleyjr/shen.clj)
  * CLR: [ShenSharp](https://github.com/rkoeninger/ShenSharp)
  * Emacs Lisp: [shen-elisp](https://github.com/deech/shen-elisp)
+ * Graal: [shen-truffle](https://github.com/ragnard/shen-truffle)
  * Haskell: [shentong](https://github.com/mthom/shentong)
  * Java: [Shen.java](https://github.com/hraberg/Shen.java)
  * Javascript: [shen-js](https://github.com/gravicappa/shen-js)
- * Python: [shen-py](https://github.com/gravicappa/shen-py), [pyshen](https://github.com/yminer/pyshen)
+ * Python:
+   * [shen-py](https://github.com/gravicappa/shen-py)
+   * [pyshen](https://github.com/yminer/pyshen)
  * Ruby: [shen-ruby](https://github.com/gregspurrier/shen-ruby)
  * Scheme: [shen-scheme](http://github.com/tizoc/shen-scheme)
  * Wasp-Lisp: [shen-wasp](https://github.com/doublec/shen-wasp)
