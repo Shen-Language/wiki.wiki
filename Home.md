@@ -40,7 +40,7 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
 
  * C: [shen-c](https://github.com/otabat/shen-c)
  * Common Lisp:
-   * [shen-cl](https://github.com/Shen-Language/shen-cl) (CLisp, Clozure, ECL and SBCL
+   * [shen-cl](https://github.com/Shen-Language/shen-cl) (CLisp, Clozure, ECL and SBCL)
    * [Shen-SBCL](https://github.com/NHALX/Shen-SBCL)
  * Clojure: [shen.clj](https://github.com/michaelsbradleyjr/shen.clj)
  * CLR: [ShenSharp](https://github.com/rkoeninger/ShenSharp)
@@ -60,6 +60,7 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
 
   * [News Group](https://groups.google.com/forum/?hl=en#!forum/qilang)
   * [Twitter](https://twitter.com/shenlanguage)
+  * [Sub-Reddit](https://www.reddit.com/r/Qi_Shen/)
   * IRC: #shen channel @ [freenode](http://freenode.net) (irc.freenode.net)
 
 ### Blogs with Shen articles
