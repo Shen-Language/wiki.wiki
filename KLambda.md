@@ -342,7 +342,7 @@ At a minimum, a port needs to be able to optimize tail recursive functions.
 | `(and x y)`                             | `(if x y false)`                                |
 | `(or x y)`                              | `(if x true y)`                                 |
 | `(cond (x y) ...rest)`                  | `(if x y (cond ...rest))`                       |
-| `(cond)`                                | `()`                                            |
+| `(cond)`                                | `(simple-error "No condition was true")`        |
 
 ## Expected Properties
 
