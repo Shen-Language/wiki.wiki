@@ -289,9 +289,9 @@ If `run` is passed, the count of seconds from the start of program execution is 
 
 **Function** **`type`** : `any --> symbol --> any`
 
-Labels the given symbol is a type label.
+Labels the first argument expression with a type hint.
 
-__TODO: Doesn't seem to require an implemention.__
+Ports can choose to ignore these type hints. The `type` function itself can just return its first argument.
 
 **Symbol** `*language*` : `string`
 
