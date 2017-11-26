@@ -16,8 +16,8 @@ KLambda files should be loaded in the following order:
  * writer.kl
  * macros.kl
  * declarations.kl
- * types.kl
  * t-star.kl
+ * types.kl
 
 ## Entry Point
 
