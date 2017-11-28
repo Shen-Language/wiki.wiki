@@ -350,7 +350,7 @@ At a minimum, a port needs to be able to optimize tail recursive functions.
 
 ## Expected Properties
 
-|             All Should Be True            |
+|            All Should Be `true`           |
 |:------------------------------------------|
 | `(= x (cn x ""))`                         |
 | `(= x (cn "" x))`                         |
@@ -364,4 +364,17 @@ At a minimum, a port needs to be able to optimize tail recursive functions.
 | `(= y (tl (cons x y)))`                         |
 | `(= 3 (eval-kl (cons + (cons 1 (cons 2 ())))))` |
 | `(= (+ 1 2) ((+ 1) 2))`                         |
+| `(boolean? true)`                               |
+| `(boolean? false)`                              |
+| `(boolean? (intern "true"))`                    |
 | `(boolean? (intern "false"))`                   |
+
+|            All Should Be `false`          |
+|:------------------------------------------|
+| `(symbol? true)`                          |
+| `(symbol? false)`                         |
+| `(symbol? (intern "true"))`               |
+| `(symbol? (intern "false"))`              |
+| `(symbol? (lambda X X))`                  |
+| `(symbol? (value *stinput*))`             |
+| `(symbol? (trap (simple-error "") (lambda E E)))` |
