@@ -80,7 +80,9 @@ Given an object *x* and an **association list** *l*, returns the first list insi
 
 **Type:** **`A --> boolean`**
 
-Recognises booleans.
+Recognises booleans. Booleans are recognised as either the symbol `true` or the symbol `false`.
+
+Note that `boolean?` should return `true` for the symbols `true` and `false`, whether in literal form or as returned by `(intern "true")` and `(intern "false")`.
 
 
 ## bound?
@@ -856,7 +858,9 @@ Sums a list of numbers.
 
 **Type:** **`A --> boolean`**
 
-Recognises symbols.
+Recognises symbols. Symbols are recognised as any non-numeric, non-string, non-boolean value, for which `str` returns a valid symbol name.
+
+Note that `symbol?` should return `false` for the symbols `true` and `false`, whether in literal form or as returned by `(intern "true")` and `(intern "false")`.
 
 
 ## systemf
