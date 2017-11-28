@@ -129,11 +129,13 @@ Returns the message of an error originally raised by `simple-error`.
 
 **Function** **`intern`** : `string --> symbol`
 
-Returns the global symbol with the given name.
+Returns the symbol with the given name.
 
-Note that `intern("true")` or `intern("false")` returns a boolean, `(= false (symbol? (intern "true")))`. 
+Note that `(intern "true")` and `(intern "false")` return a boolean, and that `(= false (symbol? (intern "true")))`.
 
-It would be intuitive if true and false is implemented as a special symbol value, see also the definition of [boolean?](https://github.com/Shen-Language/shen-sources/blob/32dce1904b076620a36550e212b0757bd9eb503b/sources/sys.shen#L274) and [symbol?](https://github.com/Shen-Language/shen-sources/blob/32dce1904b076620a36550e212b0757bd9eb503b/sources/sys.shen#L163).
+It would be intuitive if true and false were implemented as a special symbol value.
+
+See also the documentation of [boolean?](https://github.com/Shen-Language/wiki/wiki/System-Functions#boolean) and [symbol?](https://github.com/Shen-Language/wiki/wiki/System-Functions#symbol).
 
 **Function** **`set`** : `symbol --> any --> any`
 
@@ -376,3 +378,4 @@ At a minimum, a port needs to be able to optimize tail recursive functions.
 | `(symbol? (lambda X X))`                  |
 | `(symbol? (value *stinput*))`             |
 | `(symbol? (trap (simple-error "") (lambda E E)))` |
+| `(symbol? ())`                            |
