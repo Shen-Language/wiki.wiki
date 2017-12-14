@@ -377,5 +377,5 @@ At a minimum, a port needs to be able to optimize tail recursive functions.
 | `(symbol? (intern "false"))`              |
 | `(symbol? (lambda X X))`                  |
 | `(symbol? (value *stinput*))`             |
-| `(symbol? (trap (simple-error "") (lambda E E)))` |
+| `(trap-error (simple-error "") (lambda E (symbol? E)))` |
 | `(symbol? ())`                            |
