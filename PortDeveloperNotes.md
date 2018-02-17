@@ -68,20 +68,19 @@ The type of `hash` is `A --> number --> number`. The first argument is the objec
 
 Ports that don't have access to a native hash function have no choice but to override the dictionary functions and replace them with native ones:
 
-- `(dict Size)`: constructor. Size is a positive integer greater than zero. It is a hint for how big the backing storage should be, and can be safely ignored if the underlying platform has no use for it.
-- `(dict? Dict)`: predicate. Should return true if the argument represents a dictionary, false otherwise.
-- `(dict-count Dict)`: given a dictionary, return the amount of items in it.
-- `(dict-> Dict Key Value)`: setter, sets the binding of `Key` in `Dict` to be `Value`.
-- `(<-dict Dict Key)`: getter, retrieves the value bound ot `Key` in `Dict`.
-- `(<-dict/or Dict Key OrDefault)`: like `<-dict` but returns the result of thawing `OrDefault` instead of throwing an error when `Key` has no binding in `Dict`.
-- `(dict-rm Dict Key)`: deleter, removes the binding of `Key` in `Dict`, if any.
-- `(dict-fold F Dict Acc)`: walks the dictionary calling `(F Key Value Acc)` for each item in it. The result of each call is the new value of `Acc`, once no more items are left, the final value of `Acc` is returned.
-- `(dict-keys Dict)` : given a dictionary, returns  a list containing all keys container in it.
-- `(dict-values Dict)`: given a dictionary, returns  a list containing all values container in it.
+- `(shen.dict Size)`: constructor. Size is a positive integer greater than zero. It is a hint for how big the backing storage should be, and can be safely ignored if the underlying platform has no use for it.
+- `(shen.dict? Dict)`: predicate. Should return true if the argument represents a dictionary, false otherwise.
+- `(shen.dict-count Dict)`: given a dictionary, return the amount of items in it.
+- `(shen.dict-> Dict Key Value)`: setter, sets the binding of `Key` in `Dict` to be `Value`.
+- `(shen.<-dict Dict Key)`: getter, retrieves the value bound ot `Key` in `Dict`.
+- `(shen.dict-rm Dict Key)`: deleter, removes the binding of `Key` in `Dict`, if any.
+- `(shen.dict-fold F Dict Acc)`: walks the dictionary calling `(F Key Value Acc)` for each item in it. The result of each call is the new value of `Acc`, once no more items are left, the final value of `Acc` is returned.
+- `(shen.dict-keys Dict)` : given a dictionary, returns  a list containing all keys container in it.
+- `(shen.dict-values Dict)`: given a dictionary, returns  a list containing all values container in it.
 
-If dicts native to the platform are provided, the list of functions to be overriden is: `dict`, `dict?`, `dict-count`, `dict->`, `<-dict/or`, `dict-rm`,`dict-fold`.
+If dicts native to the platform are provided, the list of functions to be overriden is: `shen.dict`, `shen.dict?`, `shen.dict-count`, `shen.dict->`, `shen.dict-rm`,`shen.dict-fold`.
 
-The rest are optional. By default `<-dict` is implemented on top of `<-dict/or` and `dict-keys` and `dict-values` on top of `dict-fold`. 
+The rest are optional. By default `shen.dict-keys` and `shen.dict-values` are implemented on top of `shen.dict-fold`. 
 
 ### File I/O
 
@@ -93,6 +92,10 @@ Some I/O functions implemented in Shen that are good candidates to override with
 The implementations in Shen read the file bytes one by one using `read-byte`, but most platforms probably have the possibility of reading the whole file in big chunks.
 
 ### Exception-less `*/or` functions
+
+**NOTE: This section is obsolete since Shen 21, all the `/or` functions were removed**
+
+**TODO:** give examples on how to optimise the cases of `(trap-error <exp> (/. E <default>))` that show up in the kernel
 
 ShenOS 20 adds some new functions with names ending in `/or`. These functions are variants of their regular versions that raise an error when they fail. The `/or` versions instead, take an extra parameter (a frozen expression), and thaw it to get the result instead of raising an error.
 
