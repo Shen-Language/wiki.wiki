@@ -7,6 +7,7 @@ KLambda files should be loaded in the following order:
  * toplevel.kl
  * core.kl
  * sys.kl
+ * dict.kl
  * sequent.kl
  * yacc.kl
  * reader.kl
