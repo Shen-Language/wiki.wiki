@@ -29,6 +29,7 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
 
  * [shen-mode for emacs](https://github.com/eschulte/shen-mode)
  * [Plugin for Sublime Text 3](https://github.com/rkoeninger/sublime-shen)
+ * [Extension for Visual Studio Code](https://github.com/tizoc/shen-vscode)
 
 ### For Port developers
 
