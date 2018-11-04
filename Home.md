@@ -14,7 +14,7 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
  * [Interactive Tutorial of the Sequent Calculus](http://logitext.mit.edu/logitext.fcgi/tutorial)
 
 ### Topics
-
+ * [[Sequent Calculus|Sequent-Calculus]]
  * [[System Functions|System-Functions]]
  * [[Native Calls|NativeCalls]]
 
