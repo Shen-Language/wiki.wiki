@@ -8,9 +8,9 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
 
  * [Shen GitHub Organization](https://github.com/Shen-Language)
  * [Shen Sources](https://github.com/Shen-Language/shen-sources)
- * ["The Shen OS Kernel Manual" page on Shen's website](http://www.shenlanguage.org/learn-shen/index.html)
- * [The Official Shen Standard](http://www.shenlanguage.org/learn-shen/shendoc.htm)
- * [Download page](http://www.shenlanguage.org/download_form.html)
+ * ["The Shen OS Kernel Manual" page on Shen's website](http://www.shenlanguage.org/learn.htm)
+ * [The Official Shen Standard](http://www.shenlanguage.org/shendoc.htm)
+ * [Download page](http://www.shenlanguage.org/download.htm)
  * [Interactive Tutorial of the Sequent Calculus](http://logitext.mit.edu/logitext.fcgi/tutorial)
 
 ### Topics
