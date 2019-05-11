@@ -50,7 +50,9 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
  * Graal: [shen-truffle](https://github.com/ragnard/shen-truffle)
  * Haskell: [shentong](https://github.com/mthom/shentong)
  * Java: [Shen.java](https://github.com/hraberg/Shen.java)
- * Javascript: [shen-js](https://github.com/gravicappa/shen-js)
+ * Javascript:
+   * [shen-js](https://github.com/gravicappa/shen-js)
+   * [ShenScript](https://github.com/rkoeninger/ShenScript)
  * Python:
    * [shen-py](https://github.com/gravicappa/shen-py)
    * [pyshen](https://github.com/yminer/pyshen)
