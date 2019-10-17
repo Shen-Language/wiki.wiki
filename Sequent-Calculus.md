@@ -1,6 +1,6 @@
 This tutorial is presented below as Shen source, so that it may be interactively evaluated.
 
-```
+```shen
 \* Shen Tutorial: Sequent Calculus *\
 
 
