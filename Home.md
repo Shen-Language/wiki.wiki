@@ -59,6 +59,7 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
  * Ruby: [shen-ruby](https://github.com/gregspurrier/shen-ruby)
  * Scheme: [shen-scheme](http://github.com/tizoc/shen-scheme)
  * Wasp-Lisp: [shen-wasp](https://github.com/doublec/shen-wasp)
+ * Go: [shen-go](https://github.com/tiancaiamao/shen-go)
 
 ### Community
 
