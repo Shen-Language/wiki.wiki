@@ -74,6 +74,10 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
   * [klltkr](http://www.klltkr.com)
   * [Some Qi articles on the old lambdassociates website](http://www.shenlanguage.org/lambdassociates/htdocs/studies/index.htm)
 
+### Blogs with Type Theory articles
+  * [Understanding Typing Judgements](https://www.hedonisticlearning.com/posts/understanding-typing-judgments.html)
+
+
 ### Book
 
 The official guide to Shen, _The Book of Shen_, can be bought [here](https://www.amazon.com/Book-Shen-Third-Mark-Tarver/dp/1784562130/ref=sr_1_5?ie=UTF8&qid=1494882009&sr=8-5&keywords=book+of+shen).
