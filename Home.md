@@ -72,7 +72,7 @@ The goal of this wiki is to collect information about the [Shen](http://shenlang
 
   * [imagine27](https://web.archive.org/web/20180826184852/http://jng.imagine27.com/index.php/category/functional-programming/shen-qi)
   * [klltkr](https://web.archive.org/web/20150307024922/http://klltkr.com/)
-  * [Some Qi articles on the old lambdassociates website](http://www.shenlanguage.org/lambdassociates/htdocs/studies/index.htm)
+  * [Some Qi articles on the old lambdassociates website](https://web.archive.org/web/20160330003000/http://www.shenlanguage.org/lambdassociates/htdocs/studies/index.htm)
 
 ### Blogs with Type Theory articles
   * [Understanding Typing Judgements](https://www.hedonisticlearning.com/posts/understanding-typing-judgments.html)
